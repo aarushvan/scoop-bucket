@@ -6,7 +6,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/aarushvan/Aorta/releases/download/v0.1.0/Aorta-0.1.0-windows-x64.zip",
-      "hash": "__AORTA_WIN_ZIP_SHA256__",
+      "hash": "8cb83499848949b59cb5e584decaaa9c48f72d6cc3b615151667ce0974676510",
       "extract_dir": "Aorta"
     }
   },
